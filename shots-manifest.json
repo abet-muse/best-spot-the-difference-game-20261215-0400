@@ -1,0 +1,34 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "bytes": 244094,
+    "format": "jpeg",
+    "width": 1280,
+    "height": 800,
+    "quality": 82
+  },
+  {
+    "name": "2-market.jpg",
+    "bytes": 257526,
+    "format": "jpeg",
+    "width": 1280,
+    "height": 800,
+    "quality": 82
+  },
+  {
+    "name": "3-meadow.jpg",
+    "bytes": 251461,
+    "format": "jpeg",
+    "width": 1280,
+    "height": 800,
+    "quality": 82
+  },
+  {
+    "name": "4-clear.jpg",
+    "bytes": 188729,
+    "format": "jpeg",
+    "width": 1280,
+    "height": 800,
+    "quality": 82
+  }
+]

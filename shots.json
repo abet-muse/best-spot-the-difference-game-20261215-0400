@@ -1,0 +1,1 @@
+[{"name":"1-cover.jpg","query":"?shot=cover&found=sail,roof","waitFor":"body[data-ready]"},{"name":"2-market.jpg","query":"?shot=market&found=awning-left,fullmoon","waitFor":"body[data-ready]"},{"name":"3-meadow.jpg","query":"?shot=meadow&found=barn,roof,sunflowers","waitFor":"body[data-ready]"},{"name":"4-clear.jpg","query":"?shot=clear","waitFor":"body[data-ready]"}]
